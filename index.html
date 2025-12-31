@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Rasa Nala | Pendidikan & Kurikulum</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;600;800&display=swap');
+
+* {
+  box-sizing: border-box;
+  font-family: 'Baloo 2', cursive;
+}
+
+body {
+  margin: 0;
+  background: linear-gradient(135deg, #ff9ad5, #ffd6ec, #c8f7ff);
+  animation: bgMove 8s infinite alternate;
+}
+
+@keyframes bgMove {
+  0% {background-position: left;}
+  100% {background-position: right;}
+}
+
+header {
+  text-align: center;
+  padding: 40px 20px;
+  background: #ff4fa3;
+  color: white;
+  box-shadow: 0 10px 30px rgba(0,0,0,.2);
+}
+
+header h1 {
+  font-size: 3em;
+  margin: 0;
+}
+
+header p {
+  font-size: 1.2em;
+}
+
+.section {
+  margin: 30px auto;
+  max-width: 1000px;
+  background: white;
+  border-radius: 30px;
+  padding: 30px;
+  box-shadow: 0 15px 40px rgba(0,0,0,.15);
+  animation: pop 0.8s ease;
+}
+
+@keyframes pop {
+  from {transform: scale(0.9); opacity: 0;}
+  to {transform: scale(1); opacity: 1;}
+}
+
+.section h2 {
+  background: linear-gradient(90deg, #ff4fa3, #ffb6d9);
+  color: white;
+  padding: 15px;
+  border-radius: 20px;
+  text-align: center;
+}
+
+.program {
+  margin-top: 20px;
+  padding: 20px;
+  background: #fff0f7;
+  border-radius: 20px;
+}
+
+.program h3 {
+  color: #ff4fa3;
+}
+
+ul {
+  padding-left: 20px;
+}
+
+li {
+  margin-bottom: 10px;
+  background: #ffe1f1;
+  padding: 10px 15px;
+  border-radius: 15px;
+  cursor: pointer;
+  transition: transform .2s, background .2s;
+}
+
+li:hover {
+  transform: scale(1.03);
+  background: #ffc1e3;
+}
+
+footer {
+  text-align: center;
+  padding: 30px;
+  color: white;
+  font-size: 1.1em;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>🌸 RASA NALA 🌸</h1>
+  <p>Program Sektor Pendidikan & Kurikulum</p>
+</header>
+
+<audio id="duck">
+  <source src="https://www.myinstants.com/media/sounds/quack.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+function quack(){
+  document.getElementById("duck").play();
+}
+</script>
+
+<!-- EDU ACTION -->
+<div class="section">
+  <h2>✨ Edu Action ✨</h2>
+
+  <div class="program">
+    <h3>EDU Camp (Empower Devote Upgrade Camp)</h3>
+
+    <p><b>Deskripsi:</b><br>
+    Program camp pengembangan diri yang dikemas dalam kegiatan edukatif, reflektif, dan kebersamaan yang mendorong peserta untuk mengupgrade diri secara spiritual dan personal.</p>
+
+    <p><b>Target Peserta:</b><br>
+    Target utama program EDU Camp ini adalah peserta didik di bangku SD/MI hingga SMP/MTs sederajat.</p>
+
+    <b>Tujuan Program:</b>
+    <ul>
+      <li onclick="quack()">Menciptakan individu yang berkarakter kuat, berakhlak mulia, dan memiliki pemahaman agama yang mendalam.</li>
+      <li onclick="quack()">Mengembangkan keterampilan hidup (soft skills) seperti kepemimpinan, kerja sama tim, dan pemecahan masalah.</li>
+      <li onclick="quack()">Mempersiapkan peserta menjadi agen perubahan sosial yang positif di lingkungan mereka.</li>
+    </ul>
+
+    <b>Impact Acara:</b>
+    <ul>
+      <li onclick="quack()">Meningkatnya pemahaman spiritual dasar peserta (akidah, ibadah, akhlak), yang menjadi pegangan di masa depan.</li>
+      <li onclick="quack()">Menciptakan pola pikir yang positif akan kesadaran diri individu di lingkungan sekitar nya.</li>
+      <li onclick="quack()">Tercipta nya akhlak mulia, empati, dan sikap saling menghargai dalam diri masing masing peserta.</li>
+      <li onclick="quack()">Meningkatnya kepercayaan diri dan motivasi menjadi pribadi yang lebih baik.</li>
+      <li onclick="quack()">Menjadi pribadi yang lebih produktif dan disiplin dengan nilai spiritual dasar.</li>
+      <li onclick="quack()">Terbentuk nya generasi muda yang paham akan nilai spiritualitas, berakhlak, dan peduli akan lingkungan.</li>
+    </ul>
+  </div>
+</div>
+
+<!-- EDU LITERACY -->
+<div class="section">
+  <h2>📚 Edu Literacy 📚</h2>
+
+  <div class="program">
+    <h3>Kata Kita</h3>
+    <p><b>Deskripsi:</b><br>
+    Program yang menjadi ruang kreatif bagi peserta untuk mengasah potensi menulis.Karya terbaik akan di pilih untuk di publikasikan sebagai bentuk apresiasi.</p>
+
+    <b>Tujuan Program:</b>
+    <ul>
+      <li onclick="quack()">Menjadi wadah bagi pemuda dan remaja untuk menyalurkan gagasan, pengalaman, dan sudut pandang mereka melalui karya tulis.</li>
+      <li onclick="quack()">Meningkatkan kemampuan literasi, berpikir kritis, dan kreativitas menulis.</li>
+      <li onclick="quack()">Mendorong budaya menulis dan membaca di kalangan generasi muda.</li>
+      <li onclick="quack()">Menghasilkan karya tulis berkualitas yang layak dipublikasikan dan dibukukan.</li>
+      <li onclick="quack()">Memberikan pengalaman nyata proses kepenulisan hingga penerbitan buku.</li>
+    </ul>
+  </div>
+
+  <div class="program">
+    <h3>Book For Change</h3>
+    <p><b>Deskripsi:</b><br>
+    Donasi buku melalui pengumpulan dan penyaluran buku untuk meningkatkan literasi bagi masyarakat yang membutuhkan.</p>
+
+    <b>Problem Solving:</b>
+    <ul>
+      <li onclick="quack()">Menghimpun dan mendistribusikan buku layak baca & relevan sesuai jenjang.</li>
+      <li onclick="quack()">Melakukan kurasi buku agar sesuai kebutuhan lembaga penerima.</li>
+      <li onclick="quack()">Mengadakan kegiatan pendamping literasi (reading session, book talk).</li>
+    </ul>
+  </div>
+</div>
+
+<!-- EDU IMPACT -->
+<div class="section">
+  <h2>🎤 Edu Impact 🎤</h2>
+
+  <div class="program">
+    <h3>Edu Talks</h3>
+    <p><b>Deskripsi:</b><br>
+    Sebagai ruang belajar untuk menggali potensi diri dan membangun karakter positif dalam diri setiap peserta melalu seminar pendidikan dan pengembangan diri</p>
+
+    <b>Problem Solving:</b>
+    <ul>
+      <li onclick="quack()">Menyajikan seminar interaktif dengan pembicara kompeten dan inspiratif.</li>
+      <li onclick="quack()">Menghadirkan topik actual.</li>
+      <li onclick="quack()">Membuka sesi diskusi & tanya jawab sebagai ruang refleksi dan klarifikasi.</li>
+      <li onclick="quack()">Memberikan insight praktis dan motivasi yang dapat langsung diterapkan peserta.</li>
+    </ul>
+  </div>
+</div>
+
+<footer>
+  🩷 Rasa Nala — Bergerak dengan Hati, Bertumbuh dengan Ilmu 🩷
+</footer>
+
+</body>
+</html>
